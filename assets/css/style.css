@@ -80,8 +80,9 @@ nav .links a.on{opacity:1;border-color:var(--gold)}
 .tl .n{font:700 13px Inter;color:var(--goldink);margin-bottom:8px}.tl .now .n{color:var(--gold)}
 .tl h3{margin-bottom:6px}.tl p{font-size:15px;margin:0;color:var(--mute)}.tl .now p{color:#ffe3e9}
 .tl .big{font:700 34px Sora;color:var(--goldink);margin-top:10px;display:block}.tl .now .big{color:var(--gold)}
-.ach{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
-@media(max-width:900px){.ach{grid-template-columns:minmax(0,1fr)}}
+.ach{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+@media(max-width:1000px){.ach{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.ach{grid-template-columns:minmax(0,1fr)}}
 .ach>div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
 .ach>div h3{margin-bottom:6px}.ach>div>p{margin:0;font-size:15px;color:var(--mute)}
 .meter{height:12px;background:var(--zone);border-radius:9px;margin:14px 0 6px;overflow:hidden;border:1px solid var(--line)}
