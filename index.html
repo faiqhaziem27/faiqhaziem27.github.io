@@ -1,44 +1,154 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faiq Haziem ePortfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
-  <header>
-    <h1>Your Name</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
-  </header>
+<div id="bar" aria-hidden="true"></div><button id="top" type="button" aria-label="Back to top">↑</button>
 
-  <main>
-    <section id="about">
-      <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
-    </section>
+<nav><div class="wrap"><b>Faiq Haziem</b><div class="links" id="nav">
+<a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#talk">Industry talk</a><a href="#video">Case study</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+</div></div></nav>
 
-    <section id="work">
-      <h2>Selected Work</h2>
-      <article>
-        <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
-      </article>
-    </section>
+<header class="band" id="about"><div class="wrap hero">
+<div class="about">
+<img class="av" src="assets/images/profile.jpg" alt="Photo of Mohamad Faiq Haziem" width="132" height="132">
+<h1>Mohamad Faiq Haziem bin Mohammed Shaharin</h1>
+<div class="role">First-year Computer Science (Data Engineering) student at Universiti Teknologi Malaysia</div>
+<div class="meta">Matric no. A26CS0175 · Cheras, Selangor · He/Him</div>
+<p>I like turning messy data into something useful. I build small web apps with Python, Flask and SQL, and I'm learning how real data pipelines are designed, from collecting data all the way to serving it to users.</p>
+<div class="stats">
+<div><b>3.99</b><span>Foundation CGPA</span></div>
+<div><b>20th</b><span>of 351 teams, Malaysia Testing Cup</span></div>
+<div><b>8</b><span>public GitHub repos</span></div>
+<div><b>2</b><span>Harvard CS50 courses</span></div>
+</div>
+<div class="acts"><a class="btn solid" href="#projects">See my projects</a><a class="btn" href="https://github.com/faiqhaziem27">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mohamad-faiq-haziem-a167b5442/">LinkedIn</a></div>
+</div>
+<div class="pipe">
+<svg id="pipe" viewBox="0 0 600 300" role="img" aria-label="Data engineering lifecycle diagram with five stages">
+<defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#f2b33d"/><stop offset="1" stop-color="#ff7a59"/></linearGradient>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a0e2a"/><stop offset="1" stop-color="#3d0819"/></linearGradient></defs>
+<rect width="600" height="300" rx="14" fill="url(#sky)"/>
+<g opacity=".18" stroke="#fff"><path d="M0 250 Q150 220 300 245 T600 235" fill="none"/><path d="M0 270 Q160 250 300 268 T600 258" fill="none"/></g>
+<rect x="20" y="226" width="560" height="54" rx="10" fill="#2a0511"/>
+<path d="M40 253 H560" stroke="#fff" stroke-opacity=".35" stroke-width="3" stroke-dasharray="14 12"/>
+<g id="car"><rect x="-22" y="-11" width="44" height="18" rx="6" fill="#f2b33d"/><rect x="-12" y="-19" width="22" height="10" rx="4" fill="#ffd98a"/><circle cx="-12" cy="8" r="5" fill="#1d1216"/><circle cx="12" cy="8" r="5" fill="#1d1216"/>
+<animateMotion dur="9s" repeatCount="indefinite" path="M40 250 H560"/></g>
+<path id="flow" d="M70 120 C120 60 170 60 190 120 S260 180 300 120 S380 60 410 120 S480 180 530 120" fill="none" stroke="url(#g1)" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+<g fill="#fff" class="dots"><circle r="4"><animateMotion dur="4s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle><circle r="4"><animateMotion dur="4s" begin="-1.3s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle><circle r="4"><animateMotion dur="4s" begin="-2.6s" repeatCount="indefinite"><mpath href="#flow"/></animateMotion></circle></g>
+<g id="stages"></g>
+</svg>
+<div class="sbtn" id="sbtn"></div>
+<div class="pinfo" id="pinfo" aria-live="polite"><h3></h3><p></p></div>
+<div class="pcap">Tap a stage. The data engineering lifecycle, explained with Waze, from my group's SCST1133 case study video.</div>
+</div>
+</div></header>
 
-    <section id="reflection">
-      <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
-    </section>
-  </main>
+<section class="band" id="education"><div class="wrap">
+<h2>Education</h2>
+<p class="lead">From primary school in Cheras to my dream university, UTM.</p>
+<div class="tl">
+<article><div class="n">Primary school</div><h3>SK Cheras Jaya</h3><p>Where it all started, in Cheras, Selangor.</p></article>
+<article><div class="n">Secondary school</div><h3>SMK Bandar Baru Sungai Long</h3><p>Sijil Pelajaran Malaysia (SPM)</p><span class="big">5A · 4B+ · 1B</span></article>
+<article><div class="n">Foundation</div><h3>Foundation in Computer Science, UTM</h3><p>Cumulative GPA</p><span class="big">3.99</span></article>
+<article class="now"><div class="n">Now · Year 1</div><h3>Bachelor of Computer Science (Data Engineering), UTM</h3><p>Session 2026/2027. Learning how data is collected, stored, moved, cleaned and served.</p></article>
+</div>
+<div class="ach">
+<div><h3>Malaysia Testing Cup 2026 · Team Hado 101</h3><p>National pre-qualifier for the World's Best Tester championship. I decided what to test, wrote the prompts that helped us find and document bugs, and double-checked every bug before submitting.</p>
+<div class="meter" aria-hidden="true"><i></i></div><p><b style="color:var(--goldink)">20th of 351 teams (top 6%)</b> · 23 valid bugs found</p></div>
+<div><h3>CS50x</h3><p>Harvard's Introduction to Computer Science. Final project: STUDYIQ, a study progress tracker.</p></div>
+<div><h3>CS50P</h3><p>Harvard's Introduction to Programming with Python. Final project: a contact detail extractor.</p></div>
+</div>
+</div></section>
 
-  <footer><p>© 2026 Your Name</p></footer>
+<section class="band" id="projects"><div class="wrap">
+<h2>Projects</h2>
+<p class="lead">Things I've built and worked on. Filter by type, and open any card on GitHub.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter projects"></div>
+<div class="pg" id="pg"></div>
+</div></section>
+
+<section class="band" id="talk"><div class="wrap">
+<h2>Industry talk 1: Creative Thinking</h2>
+<p class="lead">SCST1133 Data Engineering Ecosystem · Academic writing on the industry talk by Dr Zahari Othman, 3 November 2026, UTM Skudai. Dr Zahari has spent over 49 years teaching university mathematics and pedagogy, and gave the one-day course to about 170 data engineering students.</p>
+<div class="tg">
+<div class="panel"><h3>Four types of thinking</h3>
+<div class="tabs" id="tabs" role="tablist"></div>
+<div class="tbody" id="tbody" role="tabpanel"></div>
+</div>
+<div class="panel"><h3>Polya's problem-solving model</h3>
+<p style="font-size:15px">The method I now use instead of randomly changing values in my code until it works. Tap each step.</p>
+<div class="polya" id="polya"></div>
+<div class="pnote" id="pnote" aria-live="polite"></div>
+<h3 style="margin-top:18px">Higher-Order Thinking Skills</h3>
+<p style="font-size:15px;margin:0">HOTS goes beyond remembering facts: analysing (breaking information down), evaluating (justifying a decision) and creating (making something new), supported by metacognition, which means thinking about your own thinking. Our report applied this to Grab: engineers analyse messy order data, evaluate pipeline designs for speed and cost, then build a real-time delivery dashboard.</p>
+</div>
+<div class="panel"><h3>My reflection</h3>
+<blockquote>I have learnt that knowledge in Computer Science can be obtained through reasoning. To truly know something means that you understand it and can apply it. Usually when solving problems in programming, I would just randomly change values in my code to fix the problem. But now, I will apply Polya's method.</blockquote>
+<div class="plan">
+<div><b>Year 1</b>Code regularly and write down my mistakes.</div>
+<div><b>Year 2</b>Finish one data project with Python and SQL each semester, and upload it to GitHub.</div>
+<div><b>Year 3</b>Do an internship where I work with real data.</div>
+</div>
+</div>
+<div class="panel"><h3>My contribution</h3>
+<ul class="log">
+<li><time>3 Nov</time><span>Attended the talk with the group.</span></li>
+<li><time>13 Nov</time><span>Searched Google Scholar for papers on applying HOTS in computer science and data engineering ("computational thinking", "data cleaning problems").</span></li>
+<li><time>14 Nov</time><span>Set up the report layout and reference format, and checked that our sources (Rahm and Do, 2000) supported Section 4.</span></li>
+<li><time>19 Nov</time><span>Created the S1-G06 GitHub Project Board and linked it to the group repository.</span></li>
+</ul>
+<div class="team"><span>Kenneth Saw Chzi Yang</span><span class="me">Mohamad Faiq Haziem</span><span>Kyra Nuha Chiang</span><span>Meggavartini Arumugam</span></div>
+</div>
+</div>
+<div class="tfoot"><a class="btn solid" href="docs/Industry-Talk-1-Report-S01-G06.pdf">Read the full report (PDF)</a><a class="btn" href="https://github.com/SCST1133-2026-fall/s1-g06">Group repository</a><a class="btn" href="https://github.com/orgs/SCST1133-2026-fall/projects/55">Project board</a><a class="btn" href="https://www.linkedin.com/feed/update/urn:li:activity:7523771406892019713">My LinkedIn post</a></div>
+</div></section>
+
+<section class="band" id="video"><div class="wrap vg">
+<a class="vid" href="https://youtu.be/EpFZ8CeKH4c" aria-label="Watch the case study video on YouTube">
+<svg viewBox="0 0 640 360" aria-hidden="true">
+<defs><linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e1d45"/><stop offset="1" stop-color="#4a0a21"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#vs)"/>
+<g fill="none" stroke="#ffffff" stroke-opacity=".14" stroke-width="18" stroke-linecap="round"><path d="M-20 280 C120 240 200 300 330 230 S520 120 660 160"/><path d="M120 -20 C140 100 90 200 180 380"/><path d="M420 -20 C440 120 520 220 500 380"/></g>
+<g fill="none" stroke="#f2b33d" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14"><path d="M-20 280 C120 240 200 300 330 230 S520 120 660 160"/></g>
+<g><path d="M150 236 c0 -22 32 -22 32 0 c0 16 -16 30 -16 30 s-16 -14 -16 -30z" fill="#f2b33d"/><circle cx="166" cy="236" r="6" fill="#4a0a21"/></g>
+<g><path d="M480 146 c0 -22 32 -22 32 0 c0 16 -16 30 -16 30 s-16 -14 -16 -30z" fill="#ffffff"/><circle cx="496" cy="146" r="6" fill="#8e1d45"/></g>
+<g class="play"><circle cx="320" cy="180" r="44" fill="#ffffff"/><path d="M308 158 L346 180 L308 202z" fill="#6e1031"/></g>
+<rect x="0" y="300" width="640" height="60" fill="#00000055"/>
+<text x="24" y="336" fill="#fff" font-family="Sora,Inter,sans-serif" font-size="20" font-weight="700">The Data Engineering Lifecycle · S01-G6</text>
+<text x="616" y="336" fill="#f2b33d" font-family="Inter,sans-serif" font-size="16" font-weight="600" text-anchor="end">4:48</text>
+</svg></a>
+<div class="vinfo">
+<h2>Case study video</h2>
+<p>Our group explained the five stages of the data engineering lifecycle using Waze, which collects GPS data from drivers and turns it into live traffic updates. The video also covers why data management and security matter at every stage.</p>
+<div class="role2"><b>My part (Member 2):</b> storage and ingestion, explaining where Waze keeps its data and how it moves in through streaming and batch processing.</div>
+<dl><dt>Course</dt><dd>SCST1133 Data Engineering Ecosystem</dd><dt>Group</dt><dd>S01-G6, Faculty of Computing, UTM</dd><dt>Published</dt><dd>29 November 2026</dd><dt>YouTube link</dt><dd><a href="https://youtu.be/EpFZ8CeKH4c" style="color:var(--goldink);font-weight:600;overflow-wrap:anywhere">https://youtu.be/EpFZ8CeKH4c</a></dd></dl>
+<span style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn solid" href="https://youtu.be/EpFZ8CeKH4c">Watch on YouTube</a><button class="btn cp" data-c="https://youtu.be/EpFZ8CeKH4c">Copy</button></span>
+</div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="lead">Tools I've actually used in the projects above.</p>
+<div class="sk" id="sk"></div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap">
+<h2>Let's connect</h2>
+<p style="max-width:60ch;color:#ffdbe5">I'm looking for chances to work with real data, from student projects to internships. Say hi on GitHub or LinkedIn.</p>
+<div class="cg">
+<div><span><b>GitHub</b>github.com/faiqhaziem27</span><span style="display:flex;gap:8px"><a class="btn" href="https://github.com/faiqhaziem27">Open</a><button class="btn cp" data-c="https://github.com/faiqhaziem27">Copy</button></span></div>
+<div><span><b>LinkedIn</b>linkedin.com/in/mohamad-faiq-haziem-a167b5442</span><span style="display:flex;gap:8px"><a class="btn" href="https://www.linkedin.com/in/mohamad-faiq-haziem-a167b5442/">Open</a><button class="btn cp" data-c="https://www.linkedin.com/in/mohamad-faiq-haziem-a167b5442/">Copy</button></span></div>
+</div>
+<footer>© 2026 Mohamad Faiq Haziem · Faculty of Computing, Universiti Teknologi Malaysia</footer>
+</div></section>
+
+<script src="assets/js/main.js"></script>
 </body>
 </html>
