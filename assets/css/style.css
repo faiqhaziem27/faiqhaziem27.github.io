@@ -149,3 +149,11 @@ blockquote{margin:0;font-size:17px;line-height:1.6;border-left:4px solid var(--g
 .cg div{background:#ffffff14;border-radius:18px;padding:20px;display:flex;flex-wrap:wrap;align-items:center;gap:12px;justify-content:space-between}
 .cg span{overflow-wrap:anywhere;font-size:15px}.cg b{display:block;font-family:Sora;color:var(--gold);margin-bottom:2px}
 footer{font-size:14px;opacity:.75;margin-top:36px}
+#reflection{border-top:1px solid var(--line)}
+.rg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px}
+.rg .rc:first-child{grid-row:span 2}
+@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}.rg .rc:first-child{grid-row:auto}}
+.rc{background:var(--zone);border:1px solid var(--line);border-radius:18px;padding:22px}
+.rc h3{margin-bottom:10px}.rc p{font-size:15.5px}.rc p:last-child{margin:0}
+.rc.imp{background:var(--m);color:#fff;border-color:var(--m)}.rc.imp h3{color:var(--gold)}
+.rc ul{margin:0;padding-left:20px;display:grid;gap:8px;font-size:15.5px}

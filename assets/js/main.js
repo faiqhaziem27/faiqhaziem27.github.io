@@ -57,15 +57,15 @@ document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>
 
 const links=[...document.querySelectorAll('#nav a')];
 const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}})},{rootMargin:'-40% 0px -55% 0px'});
-['about','education','projects','talk','video','skills','contact'].forEach(id=>spy.observe(document.getElementById(id)));
-const lifts=document.querySelectorAll('.tl article,.ach>div,.pc,.sk>div,.stats div,.panel,.cg>div,.plan div,.role2');
+['about','education','projects','talk','video','reflection','skills','contact'].forEach(id=>spy.observe(document.getElementById(id)));
+const lifts=document.querySelectorAll('.tl article,.ach>div,.pc,.sk>div,.stats div,.panel,.cg>div,.plan div,.role2,.rc');
 lifts.forEach(el=>{el.classList.add('lift');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--x',(e.clientX-r.left)+'px');el.style.setProperty('--y',(e.clientY-r.top)+'px')})});
 const bar=document.getElementById('bar'),top=document.getElementById('top');
 function onScroll(){const h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';top.classList.toggle('show',h.scrollTop>600)}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 top.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 const rv=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rv.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('section .wrap>h2,section .lead,.tl article,.ach>div,.pc,.panel,.sk>div,.vid,.vinfo').forEach((el,i)=>{const r=el.getBoundingClientRect();if(r.top>innerHeight){el.classList.add('reveal');el.style.transitionDelay=(i%4)*70+'ms';rv.observe(el)}});
+document.querySelectorAll('section .wrap>h2,section .lead,.tl article,.ach>div,.pc,.panel,.sk>div,.vid,.vinfo,.rc').forEach((el,i)=>{const r=el.getBoundingClientRect();if(r.top>innerHeight){el.classList.add('reveal');el.style.transitionDelay=(i%4)*70+'ms';rv.observe(el)}});
 setTimeout(()=>document.querySelectorAll('.reveal').forEach(e=>e.classList.add('in')),4000);
 let si=1;const auto=setInterval(()=>{si=(si+1)%5;pick(si)},4500);
 ['click','pointerdown'].forEach(ev=>[g,sb].forEach(el=>el.addEventListener(ev,()=>clearInterval(auto),{once:true})));
