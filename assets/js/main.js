@@ -58,7 +58,7 @@ document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>
 const links=[...document.querySelectorAll('#nav a')];
 const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}})},{rootMargin:'-40% 0px -55% 0px'});
 ['about','education','projects','talk','video','reflection','skills','contact'].forEach(id=>spy.observe(document.getElementById(id)));
-const lifts=document.querySelectorAll('.tl article,.ach>div,.pc,.sk>div,.stats div,.panel,.cg>div,.plan div,.role2,.rc');
+const lifts=document.querySelectorAll('.tl article,.ach>div,.pc,.sk>div,.stats div,.panel,.cg>div,.plan div,.role2,.rc,.tcard');
 lifts.forEach(el=>{el.classList.add('lift');el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();el.style.setProperty('--x',(e.clientX-r.left)+'px');el.style.setProperty('--y',(e.clientY-r.top)+'px')})});
 const bar=document.getElementById('bar'),top=document.getElementById('top');
 function onScroll(){const h=document.documentElement,m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+'%';top.classList.toggle('show',h.scrollTop>600)}
@@ -72,3 +72,10 @@ let si=1;const auto=setInterval(()=>{si=(si+1)%5;pick(si)},4500);
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)clearInterval(auto);
 
 }
+
+const lbox=document.getElementById('lb'),lbi=document.getElementById('lbimg'),lbc=document.getElementById('lbcap');let lbFrom=null;
+function lbClose(){lbox.hidden=true;document.body.style.overflow='';if(lbFrom)lbFrom.focus()}
+document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',()=>{lbFrom=t;lbi.src=t.dataset.src;lbi.alt=t.dataset.cap;lbc.textContent=t.dataset.cap;lbox.hidden=false;document.body.style.overflow='hidden';document.getElementById('lbx').focus()}));
+document.getElementById('lbx').addEventListener('click',lbClose);
+lbox.addEventListener('click',e=>{if(e.target===lbox)lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!lbox.hidden)lbClose()});

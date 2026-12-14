@@ -20,7 +20,10 @@ Live site: https://faiqhaziem27.github.io
 ├── assets/
 │   ├── css/style.css           # all styles
 │   ├── js/main.js              # interactions (diagram, filters, tabs, hover, scroll)
-│   └── images/profile.jpg      # profile photo
+│   └── images/
+│       ├── profile.jpg         # profile photo
+│       └── certs/              # certificate images
 └── docs/
-    └── Industry-Talk-1-Report-S01-G06.pdf
+    ├── Industry-Talk-1-Report-S01-G06.pdf
+    └── certificates/           # certificate PDFs
 ```
