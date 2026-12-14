@@ -79,3 +79,11 @@ document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',()=>{l
 document.getElementById('lbx').addEventListener('click',lbClose);
 lbox.addEventListener('click',e=>{if(e.target===lbox)lbClose()});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&!lbox.hidden)lbClose()});
+
+const lbPrev=document.getElementById('lbp'),lbNext=document.getElementById('lbn');
+function lbGroup(){return lbFrom&&lbFrom.dataset.g?[...document.querySelectorAll('.thumb[data-g="'+lbFrom.dataset.g+'"]')]:null}
+function lbUpd(){const g=lbGroup();lbPrev.hidden=lbNext.hidden=!g}
+function lbStep(d){const g=lbGroup();if(!g)return;let i=(g.indexOf(lbFrom)+d+g.length)%g.length;lbFrom=g[i];lbi.src=lbFrom.dataset.src;lbi.alt=lbFrom.dataset.cap;lbc.textContent=lbFrom.dataset.cap}
+document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',lbUpd));
+lbPrev.addEventListener('click',()=>lbStep(-1));lbNext.addEventListener('click',()=>lbStep(1));
+addEventListener('keydown',e=>{if(lbox.hidden)return;if(e.key==='ArrowLeft')lbStep(-1);else if(e.key==='ArrowRight')lbStep(1)});
