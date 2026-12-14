@@ -56,8 +56,8 @@ nav .links a.on{opacity:1;border-color:var(--gold)}
 .role{font-size:clamp(18px,2vw,21px);margin:14px 0 8px;color:#ffe3b0}
 .meta{opacity:.8;font-size:15px;margin-bottom:22px}
 .about p{max-width:56ch;opacity:.95}
-.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:24px 0}
-@media(max-width:520px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:24px 0}
+@media(max-width:520px){.stats{grid-template-columns:minmax(0,1fr)}}
 .stats div{background:#ffffff14;border-radius:14px;padding:12px}
 .stats b{display:block;font:700 26px Sora;color:var(--gold)}.stats span{font-size:13px;opacity:.85}
 .acts{display:flex;flex-wrap:wrap;gap:10px}
